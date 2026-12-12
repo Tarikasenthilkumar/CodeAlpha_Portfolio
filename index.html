@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarika S | Portfolio</title>
+  <meta name="description" content="Portfolio of Tarika S — Computer Science (Cyber Security) student and frontend developer." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Tarika<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-text reveal">
+      <p class="greeting">Hi, I'm</p>
+      <h1>Tarika S</h1>
+      <h2><span id="typed"></span><span class="cursor">|</span></h2>
+      <p class="tagline">Computer Science (Cyber Security) student who builds clean, responsive web interfaces and loves breaking things to make them safer.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-avatar reveal">
+      <div class="avatar-ring"><div class="avatar">TS</div></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2 class="section-title reveal">About <span>Me</span></h2>
+    <div class="about-grid">
+      <p class="reveal">
+        I'm a B.E. Computer Science and Engineering (Cyber Security) student at
+        Sri Krishna College of Engineering &amp; Technology, Coimbatore (2024 – 2028), from Mettupalayam.
+        I enjoy turning ideas into fast, accessible websites, and I spend my free time
+        sharpening my security skills on TryHackMe. I'm currently a Frontend Development
+        Intern at CodeAlpha and I'm looking for cyber security internships.
+      </p>
+      <div class="stats reveal">
+        <div class="stat"><h3>2028</h3><p>Graduating</p></div>
+        <div class="stat"><h3>5+</h3><p>Projects</p></div>
+        <div class="stat"><h3>THM</h3><p>Active learner</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section alt">
+    <h2 class="section-title reveal">My <span>Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <h3>Frontend</h3>
+        <div class="skill"><span>HTML5</span><div class="bar"><i data-width="90"></i></div></div>
+        <div class="skill"><span>CSS3</span><div class="bar"><i data-width="85"></i></div></div>
+        <div class="skill"><span>JavaScript</span><div class="bar"><i data-width="75"></i></div></div>
+      </div>
+      <div class="skill-card reveal">
+        <h3>Cyber Security</h3>
+        <div class="skill"><span>Networking basics</span><div class="bar"><i data-width="75"></i></div></div>
+        <div class="skill"><span>Linux</span><div class="bar"><i data-width="70"></i></div></div>
+        <div class="skill"><span>Web security</span><div class="bar"><i data-width="65"></i></div></div>
+      </div>
+      <div class="skill-card reveal">
+        <h3>Tools</h3>
+        <div class="tags">
+          <span>Git</span><span>GitHub</span><span>VS Code</span><span>TryHackMe</span>
+          <span>Python</span><span>Wireshark</span><span>Nmap</span><span>Burp Suite</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h2 class="section-title reveal">My <span>Projects</span></h2>
+    <div class="projects-grid">
+      <article class="project reveal">
+        <div class="project-icon">🖼️</div>
+        <h3>Image Gallery</h3>
+        <p>Responsive gallery with category filters, hover effects and a lightbox with keyboard and swipe navigation.</p>
+        <div class="tags small"><span>HTML</span><span>CSS</span><span>JS</span></div>
+      </article>
+      <article class="project reveal">
+        <div class="project-icon">🧮</div>
+        <h3>Calculator</h3>
+        <p>Calculator with all four operations, percent, sign toggle, full keyboard support and a light/dark theme.</p>
+        <div class="tags small"><span>HTML</span><span>CSS</span><span>JS</span></div>
+      </article>
+      <article class="project reveal">
+        <div class="project-icon">🛡️</div>
+        <h3>MailSentry</h3>
+        <p>AI-powered email threat detection and forensics tool, being built with a three-member team.</p>
+        <div class="tags small"><span>Security</span><span>AI</span><span>In progress</span></div>
+      </article>
+      <article class="project reveal">
+        <div class="project-icon">💼</div>
+        <h3>This Portfolio</h3>
+        <p>Single-page responsive portfolio with smooth scrolling, scroll animations and a typing effect.</p>
+        <div class="tags small"><span>HTML</span><span>CSS</span><span>JS</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume" class="section alt">
+    <h2 class="section-title reveal">My <span>Resume</span></h2>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <span class="tl-date">Nov 2026 – Dec 2026</span>
+        <h3>Frontend Development Intern — CodeAlpha</h3>
+        <p>Built an image gallery, a calculator and this portfolio using HTML, CSS and JavaScript.</p>
+      </div>
+      <div class="tl-item reveal">
+        <span class="tl-date">2024 – 2028</span>
+        <h3>B.E. CSE (Cyber Security)</h3>
+        <p>Sri Krishna College of Engineering &amp; Technology, Coimbatore.</p>
+      </div>
+      <div class="tl-item reveal">
+        <span class="tl-date">Ongoing</span>
+        <h3>Hands-on security practice — TryHackMe</h3>
+        <p>Working through rooms on networking, Linux, web exploitation and defensive security.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2 class="section-title reveal">Contact <span>Me</span></h2>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p>Open to internships, collaborations and a good security challenge. Drop a message!</p>
+        <a href="mailto:tarika.portfolio@example.com">✉️ tarika.portfolio@example.com</a>
+        <p>📍 Coimbatore, Tamil Nadu</p>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="email" name="email" placeholder="Your email" required />
+        <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>© <span id="year"></span> Tarika S · Built for the CodeAlpha Frontend Internship</footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
